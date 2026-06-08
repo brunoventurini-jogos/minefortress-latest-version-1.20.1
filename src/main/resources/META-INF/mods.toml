@@ -1,0 +1,30 @@
+modLoader="javafxmod"
+loaderVersion="[47,)"
+license="MIT"
+showAsResourcePack=false
+
+[[mods]]
+modId="minefortress"
+version="${version}"
+displayName="MineFortress"
+description="The Real-Time Strategy mod for minecraft. Manage a group of pawns, to survive and grow your village"
+displayURL="https://minecraftfortress.org/"
+logoFile="assets/minefortress/logo.png"
+
+[[authors]]
+name="remmintan"
+email="remmintan@example.com"
+
+[[dependencies.minefortress]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.minefortress]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,)"
+    ordering="NONE"
+    side="BOTH"
